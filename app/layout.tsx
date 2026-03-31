@@ -15,7 +15,6 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: 'DKW Group | Video, Marketing, Social Media & Web Development',
   description: 'DKW Group - agencja kreatywna specjalizująca się w produkcji wideo, marketingu internetowym, podcastach i tworzeniu stron WWW.',
-  generator: 'v0.app',
   manifest: '/site.webmanifest',
   icons: {
     icon: [

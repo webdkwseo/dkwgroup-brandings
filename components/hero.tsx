@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion"
 
-// v2
 const stats = [
   { value: "+10 mln", label: "wyświetleń organicznych" },
   { value: "+450 tys.", label: "subskrybentów na kanałach" },
