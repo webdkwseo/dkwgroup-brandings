@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { ArrowUpRight } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 
 interface Service {
   label: string
@@ -18,6 +19,10 @@ interface BrandCardProps {
   href: string
   index: number
   accentLabel?: string
+  logoSrc?: string
+  logoAlt?: string
+  logoWidth?: number
+  logoHeight?: number
 }
 
 export function BrandCard({
@@ -29,6 +34,10 @@ export function BrandCard({
   href,
   index,
   accentLabel,
+  logoSrc,
+  logoAlt,
+  logoWidth = 140,
+  logoHeight = 44,
 }: BrandCardProps) {
   return (
     <motion.div
@@ -37,7 +46,7 @@ export function BrandCard({
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.6, delay: index * 0.1 }}
     >
-      <article className="group border border-border rounded-none bg-card overflow-hidden hover:border-accent/50 transition-colors duration-500">
+      <article className="group border border-border bg-card overflow-hidden hover:border-[#F97316]/40 transition-colors duration-500">
         {/* Top bar */}
         <div className="flex items-center justify-between px-8 py-5 border-b border-border">
           <div className="flex items-center gap-4">
@@ -45,7 +54,7 @@ export function BrandCard({
               0{index + 1}
             </span>
             {accentLabel && (
-              <span className="text-[10px] font-semibold text-accent uppercase tracking-widest border border-accent/30 px-2 py-0.5 rounded-sm">
+              <span className="text-[10px] font-semibold text-[#F97316] uppercase tracking-widest border border-[#F97316]/30 px-2 py-0.5">
                 {accentLabel}
               </span>
             )}
@@ -54,7 +63,7 @@ export function BrandCard({
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-accent transition-colors duration-300 font-mono"
+            className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-[#F97316] transition-colors duration-300 font-mono"
           >
             {href.replace("https://", "")}
             <ArrowUpRight className="w-3.5 h-3.5" />
@@ -62,13 +71,25 @@ export function BrandCard({
         </div>
 
         <div className="px-8 py-10 grid md:grid-cols-2 gap-10">
-          {/* Left: name + description */}
+          {/* Left: logo/name + description */}
           <div className="flex flex-col justify-between gap-8">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold font-mono text-foreground tracking-tight group-hover:text-accent transition-colors duration-300">
-                {name}
-              </h2>
-              <p className="text-sm text-muted-foreground uppercase tracking-[0.25em] mt-2">
+              {logoSrc ? (
+                <div className="mb-4">
+                  <Image
+                    src={logoSrc}
+                    alt={logoAlt ?? name}
+                    width={logoWidth}
+                    height={logoHeight}
+                    className="object-contain object-left"
+                  />
+                </div>
+              ) : (
+                <h2 className="text-3xl md:text-4xl font-bold font-mono text-foreground tracking-tight group-hover:text-[#F97316] transition-colors duration-300 mb-2">
+                  {name}
+                </h2>
+              )}
+              <p className="text-sm text-muted-foreground uppercase tracking-[0.25em]">
                 {tagline}
               </p>
             </div>
@@ -77,7 +98,7 @@ export function BrandCard({
               <p className="text-muted-foreground leading-relaxed text-pretty">
                 {description}
               </p>
-              <p className="text-foreground font-semibold leading-relaxed text-pretty border-l-2 border-accent pl-4">
+              <p className="text-foreground font-semibold leading-relaxed text-pretty border-l-2 border-[#F97316] pl-4">
                 {pitch}
               </p>
             </div>
@@ -86,7 +107,7 @@ export function BrandCard({
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              className="self-start inline-flex items-center gap-2 bg-accent text-accent-foreground text-xs font-bold uppercase tracking-widest px-5 py-3 rounded-sm hover:bg-accent/90 transition-colors duration-300"
+              className="self-start inline-flex items-center gap-2 bg-[#F97316] text-white text-xs font-bold uppercase tracking-widest px-5 py-3 hover:bg-[#F97316]/90 transition-colors duration-300"
             >
               Odwiedź stronę
               <ArrowUpRight className="w-3.5 h-3.5" />
@@ -94,7 +115,7 @@ export function BrandCard({
           </div>
 
           {/* Right: services */}
-          <div className="space-y-3">
+          <div>
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground font-semibold mb-5">
               Zakres usług
             </p>
@@ -103,7 +124,7 @@ export function BrandCard({
                 key={service.label}
                 className="flex gap-4 py-3 border-b border-border last:border-0"
               >
-                <span className="text-[10px] font-mono text-accent mt-0.5 shrink-0">
+                <span className="text-[10px] font-mono text-[#F97316] mt-0.5 shrink-0">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <div>

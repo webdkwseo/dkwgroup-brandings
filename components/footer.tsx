@@ -32,7 +32,7 @@ export function Footer() {
           <div className="space-y-5">
             <div>
               <span className="text-xl font-bold font-mono tracking-tight text-foreground">
-                DKW<span className="text-accent">.</span>
+                DKW<span className="text-[#F97316]">.</span>
               </span>
               <p className="text-xs text-muted-foreground uppercase tracking-widest mt-1">
                 Group
@@ -59,7 +59,7 @@ export function Footer() {
                     rel="noopener noreferrer"
                     className="group flex items-center justify-between"
                   >
-                    <span className="text-foreground text-sm group-hover:text-accent transition-colors duration-300">
+                    <span className="text-foreground text-sm group-hover:text-[#F97316] transition-colors duration-300">
                       {brand.name}
                     </span>
                     <span className="text-muted-foreground text-xs">
@@ -106,7 +106,7 @@ export function Footer() {
         >
           <p>© {new Date().getFullYear()} DKW Group. Wszystkie prawa zastrzeżone.</p>
           <p className="font-mono tracking-wider">
-            POWERED BY <span className="text-accent">DKWGROUP.NET</span>
+            POWERED BY <span className="text-[#F97316]">DKWGROUP.NET</span>
           </p>
         </motion.div>
       </div>

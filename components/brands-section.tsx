@@ -8,6 +8,10 @@ const brands = [
     name: "DKW Group",
     tagline: "Agencja Kreatywna · Video & Marketing",
     accentLabel: "Marka główna",
+    logoSrc: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/DKWinverted-CmPdP9yraPmc3vNh0nE0gMBj9xQvhf.webp",
+    logoAlt: "DKW Group",
+    logoWidth: 140,
+    logoHeight: 48,
     description:
       "DKW Group to agencja kreatywna specjalizująca się w produkcji filmów reklamowych, podcastów, transmisji live oraz kompleksowym marketingu w social media. Nasz zespół ekspertów wie, jak tworzyć treści, które realnie wspierają sprzedaż i budują lojalność klientów.",
     pitch:
@@ -40,6 +44,10 @@ const brands = [
     name: "Podcast Katowice",
     tagline: "Studio Nagrań · Wideo & Podcast",
     accentLabel: "Studio",
+    logoSrc: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/podcastkatowice-rSkekJDj82gePFfabXO8E5mD9qjN7L.avif",
+    logoAlt: "Podcast Katowice",
+    logoWidth: 180,
+    logoHeight: 56,
     description:
       "Profesjonalne studio nagrań wideo i podcast w centrum Katowic. Stworzyliśmy przestrzeń, w której technologia i komfort spotykają się — po prostu usiądź i zacznij mówić. O kamery, światło i dźwięk zadbamy my.",
     pitch:
@@ -72,6 +80,10 @@ const brands = [
     name: "WebDKW",
     tagline: "Strony WWW · SEO & Analityka",
     accentLabel: "Web & Data",
+    logoSrc: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WebDKW%20Logo%20Bia%C5%82e-A3pCOZ8MX3cSsLo2Upzwb9AMo61xmK.png",
+    logoAlt: "WebDKW",
+    logoWidth: 160,
+    logoHeight: 48,
     description:
       "Tworzymy strony i platformy w oparciu o dane i analitykę. Regularnie raportujemy wyniki i dbamy o spokojną, relacyjną współpracę opartą na zaufaniu. Zanim cokolwiek wdrożymy — patrzymy w liczby.",
     pitch:

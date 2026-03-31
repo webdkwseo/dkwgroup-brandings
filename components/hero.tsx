@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import Link from "next/link"
+import Image from "next/image"
 import { ArrowRight } from "lucide-react"
 
 const stats = [
@@ -13,8 +14,19 @@ const stats = [
 export function Hero() {
   return (
     <section className="min-h-screen flex flex-col justify-between px-6 md:px-12 lg:px-20 pt-16 pb-12 relative overflow-hidden">
-      {/* Subtle noise texture overlay */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,oklch(0.7_0.19_41/0.06),transparent_60%)]" />
+      {/* Background image with dark overlay */}
+      <div className="absolute inset-0 z-0">
+        <Image
+          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/background-un81SvZ8R4QoZWHeV4hOsqxxrk8Qq7.avif"
+          alt=""
+          fill
+          className="object-cover object-center"
+          priority
+        />
+        <div className="absolute inset-0 bg-background/85" />
+        {/* Subtle orange tint top-right */}
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,oklch(0.7_0.19_41/0.08),transparent_55%)]" />
+      </div>
 
       {/* Nav */}
       <motion.nav
@@ -23,9 +35,13 @@ export function Hero() {
         transition={{ duration: 0.5 }}
         className="relative z-10 flex items-center justify-between"
       >
-        <span className="text-sm font-bold tracking-[0.2em] uppercase text-foreground">
-          DKW<span className="text-accent">.</span>
-        </span>
+        <Image
+          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/DKWinverted-CmPdP9yraPmc3vNh0nE0gMBj9xQvhf.webp"
+          alt="DKW Group"
+          width={120}
+          height={40}
+          className="object-contain"
+        />
         <Link
           href="mailto:contact.dkwgroup@gmail.com"
           className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-300 tracking-wide"
@@ -40,7 +56,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-accent text-xs uppercase tracking-[0.35em] font-semibold mb-8"
+          className="text-[#F97316] text-xs uppercase tracking-[0.35em] font-semibold mb-8"
         >
           Agencja Kreatywna — Katowice
         </motion.p>
@@ -54,7 +70,7 @@ export function Hero() {
           <span className="text-foreground">WIDEO,</span>
           <br />
           <span className="text-foreground">SOCIAL</span>
-          <span className="text-accent">.</span>
+          <span className="text-[#F97316]">.</span>
           <br />
           <span className="text-foreground">INTERNET</span>
           <span className="text-muted-foreground font-light">.</span>
@@ -82,14 +98,14 @@ export function Hero() {
             href="https://dkwgroup.net"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-accent text-accent-foreground text-sm font-semibold px-6 py-3 rounded-sm hover:bg-accent/90 transition-colors duration-300"
+            className="inline-flex items-center gap-2 bg-[#F97316] text-white text-sm font-semibold px-6 py-3 hover:bg-[#F97316]/90 transition-colors duration-300"
           >
             Zobacz nasze projekty
             <ArrowRight className="w-4 h-4" />
           </Link>
           <Link
             href="mailto:contact.dkwgroup@gmail.com"
-            className="inline-flex items-center gap-2 border border-border text-foreground text-sm font-semibold px-6 py-3 rounded-sm hover:border-accent hover:text-accent transition-colors duration-300"
+            className="inline-flex items-center gap-2 border border-border text-foreground text-sm font-semibold px-6 py-3 hover:border-[#F97316] hover:text-[#F97316] transition-colors duration-300"
           >
             Bezpłatna konsultacja
           </Link>
