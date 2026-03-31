@@ -1,5 +1,5 @@
 "use client"
-// refreshed
+
 import { motion } from "framer-motion"
 
 const stats = [
@@ -19,7 +19,6 @@ export function Hero() {
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-background/85" />
-        {/* Subtle orange tint top-right */}
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,oklch(0.7_0.19_41/0.08),transparent_55%)]" />
       </div>
 
@@ -36,12 +35,12 @@ export function Hero() {
           style={{ width: 120, height: 40 }}
           className="object-contain"
         />
-        <Link
+        <a
           href="mailto:contact.dkwgroup@gmail.com"
           className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-300 tracking-wide"
         >
           Skontaktuj się &rarr;
-        </Link>
+        </a>
       </motion.nav>
 
       {/* Main headline */}
@@ -81,8 +80,6 @@ export function Hero() {
           w produkcji filmów reklamowych, podcastach, transmisji live
           oraz kompleksowym marketingu w social media.
         </motion.p>
-
-
       </div>
 
       {/* Stats bar */}
