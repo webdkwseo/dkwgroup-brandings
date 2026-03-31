@@ -6,47 +6,128 @@ import { BrandCard } from "./brand-card"
 const brands = [
   {
     name: "DKW Group",
-    tagline: "Agencja Kreatywna",
-    description: "Chcesz, aby Twoja marka była widoczna w internecie i angażowała odbiorców? DKW Group to agencja kreatywna specjalizująca się w produkcji filmów reklamowych, podcastów, transmisji live oraz kompleksowym marketingu w social media.",
-    services: ["Video Production", "Social Media", "Marketing", "Live Streaming"],
-    href: "https://dkwgroup.net"
+    tagline: "Agencja Kreatywna · Video & Marketing",
+    accentLabel: "Marka główna",
+    description:
+      "DKW Group to agencja kreatywna specjalizująca się w produkcji filmów reklamowych, podcastów, transmisji live oraz kompleksowym marketingu w social media. Nasz zespół ekspertów wie, jak tworzyć treści, które realnie wspierają sprzedaż i budują lojalność klientów.",
+    pitch:
+      "Nie jesteśmy tylko podwykonawcą — stajemy się Twoim partnerem biznesowym. Ty zajmujesz się skalowaniem biznesu, a my bierzemy pełną odpowiedzialność za kreację, produkcję i dystrybucję contentu.",
+    services: [
+      {
+        label: "Produkcja Filmowa",
+        description: "Materiały wideo od koncepcji po profesjonalne nagranie. Dopracowane pod kątem każdego kanału dystrybucji.",
+      },
+      {
+        label: "Social Media Marketing",
+        description: "Kompleksowa obsługa kanałów social media — planowanie, tworzenie i publikacja treści angażujących odbiorców.",
+      },
+      {
+        label: "Podcasty",
+        description: "Pełne wsparcie w tworzeniu podcastów — od nagrania w studio, przez montaż, po publikację na platformach.",
+      },
+      {
+        label: "Nagrania Dronem",
+        description: "Spektakularne ujęcia z powietrza dronem DJI i FPV — dynamiczne nagrania krajobrazów i obiektów.",
+      },
+      {
+        label: "Transmisje Live",
+        description: "Profesjonalne transmisje na żywo z eventów, konferencji i premier produktów na wszystkich platformach.",
+      },
+    ],
+    href: "https://dkwgroup.net",
   },
   {
     name: "Podcast Katowice",
-    tagline: "Studio Nagrań",
-    description: "Po prostu usiądź i zacznij mówić. O kamery, światło i dźwięk zadbamy my. Profesjonalne studio nagrań wideo i podcast w centrum Katowic — gotowe do pracy od zaraz.",
-    services: ["Studio Audio", "Nagrania Wideo", "Postprodukcja", "Montaż"],
-    href: "https://podcastkatowice.pl"
+    tagline: "Studio Nagrań · Wideo & Podcast",
+    accentLabel: "Studio",
+    description:
+      "Profesjonalne studio nagrań wideo i podcast w centrum Katowic. Stworzyliśmy przestrzeń, w której technologia i komfort spotykają się — po prostu usiądź i zacznij mówić. O kamery, światło i dźwięk zadbamy my.",
+    pitch:
+      "Tworzymy treści, które budują autorytet i przynoszą mierzalne rezultaty. Twoja wizja, nasza technologia. Działamy również w języku angielskim.",
+    services: [
+      {
+        label: "Studio Audio & Wideo",
+        description: "Plan zdjęciowy z kamerami 4K, studyjnym oświetleniem i profesjonalnymi mikrofonami. Akustyka klasy radiowej.",
+      },
+      {
+        label: "Odcinki YouTube & Podcasty",
+        description: "Eksperckie odcinki wideo z katowickiego studia dla marek i twórców z całej aglomeracji śląskiej.",
+      },
+      {
+        label: "Montaż & Postprodukcja",
+        description: "Kompleksowy, zindywidualizowany montaż pod Twoją markę. Gotowy materiał do publikacji w 3–5 dni roboczych.",
+      },
+      {
+        label: "Transmisje Live",
+        description: "Transmisje na żywo ze studia lub Twojej lokalizacji — eventów, konferencji i premier w całej Polsce.",
+      },
+      {
+        label: "Nagrania Mobilne",
+        description: "Mobilne nagrania podcastów i wywiadów w całej Polsce i za granicą. Kursy online i szkolenia wideo.",
+      },
+    ],
+    href: "https://podcastkatowice.pl",
   },
   {
     name: "WebDKW",
-    tagline: "Strony WWW & Analityka",
-    description: "Tworzymy strony i platformy w oparciu o dane i analitykę. Regularnie raportujemy wyniki i dbamy o spokojną, relacyjną współpracę opartą na zaufaniu. Strony, które sprzedają. Dane, które zarabiają.",
-    services: ["Web Development", "SEO", "Google Analytics", "Kampanie Ads"],
-    href: "https://webdkw.net"
-  }
+    tagline: "Strony WWW · SEO & Analityka",
+    accentLabel: "Web & Data",
+    description:
+      "Tworzymy strony i platformy w oparciu o dane i analitykę. Regularnie raportujemy wyniki i dbamy o spokojną, relacyjną współpracę opartą na zaufaniu. Zanim cokolwiek wdrożymy — patrzymy w liczby.",
+    pitch:
+      "Strony, które sprzedają. Dane, które zarabiają. Skupiamy się na leadach i sprzedaży, nie na kliknięciach — mierzymy ROAS, CAC i LTV.",
+    services: [
+      {
+        label: "Audyt & Strategia Wzrostu",
+        description: "Analizujemy skąd masz ruch, gdzie go tracisz i jaki wynik jest realny. Audyt SEO, Ads i lejka sprzedażowego.",
+      },
+      {
+        label: "Strony & Platformy WWW",
+        description: "Landing page, strona firmowa, platforma sprzedażowa lub sklep — zintegrowane z kampaniami reklamowymi.",
+      },
+      {
+        label: "SEO & Kampanie Ads",
+        description: "Pozycjonowanie techniczne + content, Google Ads, Meta Ads, LinkedIn. Focus na wysokiej intencji zakupowej.",
+      },
+      {
+        label: "Analityka GA4 & CRO",
+        description: "Konfiguracja GA4, dashboardy, testy A/B i comiesięczna optymalizacja wskaźników konwersji.",
+      },
+      {
+        label: "Ratowanie Stron AI",
+        description: "Naprawiamy strony z AI, które nie konwertują — korekta architektury informacji i rewrite treści pod sprzedaż.",
+      },
+    ],
+    href: "https://webdkw.net",
+  },
 ]
 
 export function BrandsSection() {
   return (
-    <section className="px-6 py-20 md:py-32">
-      <div className="max-w-5xl mx-auto">
+    <section className="px-6 md:px-12 lg:px-20 py-20 md:py-32">
+      <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-16 md:mb-24"
+          className="mb-16 md:mb-24 flex flex-col md:flex-row md:items-end md:justify-between gap-6"
         >
-          <h2 className="text-sm text-muted-foreground uppercase tracking-widest mb-4">
-            Nasze Marki
-          </h2>
-          <p className="text-3xl md:text-4xl font-bold text-foreground max-w-2xl text-balance">
-            Kompleksowe rozwiązania kreatywne i technologiczne dla Twojego biznesu
+          <div>
+            <p className="text-accent text-xs uppercase tracking-[0.35em] font-semibold mb-4">
+              Nasze Marki
+            </p>
+            <h2 className="text-3xl md:text-5xl font-bold font-mono text-foreground max-w-2xl text-balance leading-tight">
+              Trzy marki.<br />
+              <span className="text-muted-foreground font-light">Jeden ekosystem.</span>
+            </h2>
+          </div>
+          <p className="text-muted-foreground max-w-sm leading-relaxed text-pretty md:text-right">
+            Kompleksowe rozwiązania kreatywne i technologiczne — od produkcji wideo, przez studio nagrań, po strony i analitykę.
           </p>
         </motion.div>
-        
-        <div className="space-y-6">
+
+        <div className="space-y-4">
           {brands.map((brand, index) => (
             <BrandCard key={brand.name} {...brand} index={index} />
           ))}

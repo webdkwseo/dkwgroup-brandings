@@ -1,57 +1,118 @@
 "use client"
 
 import { motion } from "framer-motion"
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
+
+const stats = [
+  { value: "+10 mln", label: "wyświetleń organicznych" },
+  { value: "+450 tys.", label: "subskrybentów na kanałach" },
+  { value: "3", label: "wyspecjalizowane marki" },
+]
 
 export function Hero() {
   return (
-    <section className="min-h-screen flex flex-col items-center justify-center px-6 py-20 relative">
-      {/* Subtle grid background */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:60px_60px]" />
-      
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
+    <section className="min-h-screen flex flex-col justify-between px-6 md:px-12 lg:px-20 pt-16 pb-12 relative overflow-hidden">
+      {/* Subtle noise texture overlay */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,oklch(0.7_0.19_41/0.06),transparent_60%)]" />
+
+      {/* Nav */}
+      <motion.nav
+        initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-        className="relative z-10 text-center max-w-4xl"
+        transition={{ duration: 0.5 }}
+        className="relative z-10 flex items-center justify-between"
       >
-        <div className="mb-8">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight text-balance">
-            <span className="text-foreground">DKW</span>
-            <span className="text-muted-foreground font-light ml-2">Group</span>
-          </h1>
-        </div>
-        
-        <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed text-pretty">
-          Wideo, Social Media, Marketing Internetowy i Strony WWW — kompleksowe rozwiązania dla Twojej marki.
-        </p>
+        <span className="text-sm font-bold tracking-[0.2em] uppercase text-foreground">
+          DKW<span className="text-accent">.</span>
+        </span>
+        <Link
+          href="mailto:contact.dkwgroup@gmail.com"
+          className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-300 tracking-wide"
+        >
+          Skontaktuj się &rarr;
+        </Link>
+      </motion.nav>
+
+      {/* Main headline */}
+      <div className="relative z-10 flex-1 flex flex-col justify-center max-w-6xl mt-12">
+        <motion.p
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="text-accent text-xs uppercase tracking-[0.35em] font-semibold mb-8"
+        >
+          Agencja Kreatywna — Katowice
+        </motion.p>
+
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.2 }}
+          className="font-mono text-[clamp(3rem,10vw,9rem)] font-bold leading-[0.9] tracking-tight text-balance"
+        >
+          <span className="text-foreground">WIDEO,</span>
+          <br />
+          <span className="text-foreground">SOCIAL</span>
+          <span className="text-accent">.</span>
+          <br />
+          <span className="text-foreground">INTERNET</span>
+          <span className="text-muted-foreground font-light">.</span>
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.4 }}
+          className="mt-10 text-muted-foreground text-base md:text-lg max-w-xl leading-relaxed text-pretty"
+        >
+          Chcesz, aby Twoja marka była widoczna w internecie i angażowała
+          odbiorców? DKW Group to agencja kreatywna specjalizująca się
+          w produkcji filmów reklamowych, podcastach, transmisji live
+          oraz kompleksowym marketingu w social media.
+        </motion.p>
 
         <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.5, duration: 0.8 }}
-          className="mt-12 flex flex-wrap justify-center gap-4 text-sm text-muted-foreground"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.55 }}
+          className="mt-10 flex flex-wrap gap-4"
         >
-          <span className="px-4 py-2 border border-border rounded-full">Video Production</span>
-          <span className="px-4 py-2 border border-border rounded-full">Podcasts</span>
-          <span className="px-4 py-2 border border-border rounded-full">Social Media</span>
-          <span className="px-4 py-2 border border-border rounded-full">Web Development</span>
+          <Link
+            href="https://dkwgroup.net"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-accent text-accent-foreground text-sm font-semibold px-6 py-3 rounded-sm hover:bg-accent/90 transition-colors duration-300"
+          >
+            Zobacz nasze projekty
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+          <Link
+            href="mailto:contact.dkwgroup@gmail.com"
+            className="inline-flex items-center gap-2 border border-border text-foreground text-sm font-semibold px-6 py-3 rounded-sm hover:border-accent hover:text-accent transition-colors duration-300"
+          >
+            Bezpłatna konsultacja
+          </Link>
         </motion.div>
-      </motion.div>
+      </div>
 
-      {/* Scroll indicator */}
+      {/* Stats bar */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 1, duration: 0.8 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2"
+        transition={{ duration: 0.8, delay: 0.7 }}
+        className="relative z-10 mt-16 pt-8 border-t border-border grid grid-cols-3 gap-6"
       >
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
-          className="w-6 h-10 border-2 border-muted-foreground/30 rounded-full flex justify-center pt-2"
-        >
-          <motion.div className="w-1.5 h-1.5 bg-muted-foreground rounded-full" />
-        </motion.div>
+        {stats.map((stat) => (
+          <div key={stat.label}>
+            <p className="text-xl md:text-3xl font-bold font-mono text-foreground">
+              {stat.value}
+            </p>
+            <p className="text-xs text-muted-foreground mt-1 tracking-wide">
+              {stat.label}
+            </p>
+          </div>
+        ))}
       </motion.div>
     </section>
   )
