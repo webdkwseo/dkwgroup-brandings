@@ -112,6 +112,42 @@ const brands = [
     ],
     href: "https://webdkw.net",
   },
+  {
+    name: "Wiktoria Skopek",
+    tagline: "Partner Strategiczny · Mindset & Video",
+    accentLabel: "Personal Brand",
+    logoSrc: "",
+    logoAlt: "Wiktoria Skopek",
+    logoWidth: 0,
+    logoHeight: 0,
+    description:
+      "Wiktoria Skopek to partner strategiczny dla ekspertów i soloprzedsiębiorców robiących 8–30 tys. zł/mies., którzy chcą przejść na poziom 50K–100K zł/mies. Łączy produkcję wideo premium, doradztwo biznesowe i pracę nad mindsetem — dostarczając kompletny system \"Plug & Play\" do budowania autorytetu i pozyskiwania klientów high-ticket.",
+    pitch:
+      "Nie jestem agencją od wrzucania postów. Biorę pełną odpowiedzialność za proces pozyskiwania Twoich klientów. Ty wchodzisz do studia i dzielisz się wiedzą — my przekuwamy to w zyskowny wideo marketing, który sprzedaje 24/7.",
+    services: [
+      {
+        label: "Strategia & Scenariusze Wideo",
+        description: "Dedykowana strategia contentowa i gotowe scenariusze dopasowane do Twojej branży. Zero wymyślania — Ty po prostu mówisz.",
+      },
+      {
+        label: "Dzień Nagraniowy w Studio",
+        description: "Profesjonalne studio Podcast Katowice lub mobilny przyjazd ze sprzętem. Prompter, reżyseria i pełne wsparcie na planie.",
+      },
+      {
+        label: "Montaż & Paczki Wideo",
+        description: "Gotowe paczki Rolek Premium (8, 12 lub 16 sztuk) z napisami, b-rollem i dźwiękiem — w max 4 dni robocze od nagrania.",
+      },
+      {
+        label: "Publikacja & Obsługa Social Media",
+        description: "Pełna obsługa Instagrama, Facebooka, TikToka i LinkedIn — harmonogram, spójność wizualna i regularność budująca zaufanie.",
+      },
+      {
+        label: "Kampanie Ads & Skalowanie",
+        description: "Opcjonalne dopalanie najlepszych Rolek kampaniami reklamowymi. Odbierasz powiadomienia o zakwalifikowanych leadach i domykasz sprzedaż.",
+      },
+    ],
+    href: "https://www.wiktoriaskopek.pl/pl",
+  },
 ]
 
 export function BrandsSection() {
@@ -130,12 +166,12 @@ export function BrandsSection() {
               Nasze Marki
             </p>
             <h2 className="text-3xl md:text-5xl font-bold font-mono text-foreground max-w-2xl text-balance leading-tight">
-              Trzy marki.<br />
+              Cztery marki.<br />
               <span className="text-muted-foreground font-light">Jeden ekosystem.</span>
             </h2>
           </div>
           <p className="text-muted-foreground max-w-sm leading-relaxed text-pretty md:text-right">
-            Kompleksowe rozwiązania kreatywne i technologiczne — od produkcji wideo, przez studio nagrań, po strony i analitykę.
+            Kompleksowe rozwiązania kreatywne i technologiczne — od produkcji wideo, przez studio nagrań i budowanie marki osobistej, po strony i analitykę.
           </p>
         </motion.div>
 
