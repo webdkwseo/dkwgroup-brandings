@@ -1,8 +1,6 @@
 "use client"
 // refreshed
 import { motion } from "framer-motion"
-import Link from "next/link"
-import { ArrowRight } from "lucide-react"
 
 const stats = [
   { value: "+10 mln", label: "wyświetleń organicznych" },
@@ -84,28 +82,7 @@ export function Hero() {
           oraz kompleksowym marketingu w social media.
         </motion.p>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.55 }}
-          className="mt-10 flex flex-wrap gap-4"
-        >
-          <Link
-            href="https://dkwgroup.net"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-[#F97316] text-white text-sm font-semibold px-6 py-3 hover:bg-[#F97316]/90 transition-colors duration-300"
-          >
-            Zobacz nasze projekty
-            <ArrowRight className="w-4 h-4" />
-          </Link>
-          <Link
-            href="mailto:contact.dkwgroup@gmail.com"
-            className="inline-flex items-center gap-2 border border-border text-foreground text-sm font-semibold px-6 py-3 hover:border-[#F97316] hover:text-[#F97316] transition-colors duration-300"
-          >
-            Bezpłatna konsultacja
-          </Link>
-        </motion.div>
+
       </div>
 
       {/* Stats bar */}
