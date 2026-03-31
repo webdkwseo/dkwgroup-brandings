@@ -1,144 +1,54 @@
-# DKW Group — Brand Hub
+# DKW Group
 
-Minimalistyczny landing page prezentujący portfolio marek DKW Group. Zbudowany w Next.js 16 z ciemnym designem i pomarańczowym akcentem.
+**Wideo, Social Media i Marketing Internetowy**
 
-![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
-![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?style=flat-square&logo=vercel)
+Chcesz, aby Twoja marka była widoczna w internecie i angażowała odbiorców? DKW Group to agencja kreatywna specjalizująca się w produkcji filmów reklamowych, podcastów, transmisji live oraz kompleksowym marketingu w social media.
+
+Działamy z Katowic i obsługujemy klientów z całej Polski.
 
 ---
 
-## O projekcie
-
-Strona stanowi centralny punkt dla wszystkich marek należących do DKW Group. Jej celem jest prezentacja zakresu działalności grupy — od produkcji wideo i marketingu w social media, przez profesjonalne studio nagraniowe, po tworzenie stron WWW opartych o dane i analitykę.
-
-Projekt budowany jest z myślą o minimalizmie, szybkości ładowania i spójnej identyfikacji wizualnej — ciemne tło, pomarańczowy akcent `#F97316`, ostre krawędzie bez border-radius.
-
----
-
-## Marki DKW Group
+## Nasze marki
 
 ### DKW Group
-**[dkwgroup.net](https://dkwgroup.net)**
+[dkwgroup.net](https://dkwgroup.net)
 
-Agencja kreatywna specjalizująca się w produkcji treści wideo i kompleksowym marketingu internetowym. Tworzymy filmy reklamowe, podcasty, transmisje live oraz prowadzimy profile w social media dla firm z różnych branż.
+Agencja kreatywna, która łączy produkcję wideo z kompleksowym marketingiem internetowym. Tworzymy treści, które sprzedają — filmy reklamowe, kampanie w social media, transmisje live i podcasty. Pomagamy markom zdobywać uwagę i budować zaangażowaną społeczność w internecie.
 
-| Usługa | Opis |
-|---|---|
-| Produkcja wideo | Filmy reklamowe, promocyjne, wizerunkowe |
-| Transmisje live | Relacje na żywo z eventów i konferencji |
-| Social Media | Zarządzanie profilami na FB, IG, TikTok, YT |
-| Podcasting | Produkcja i postprodukcja podcastów audio/wideo |
-| Kampanie online | Reklamy Meta Ads i Google Ads |
+**Co robimy:**
+- Produkcja filmów reklamowych i wizerunkowych
+- Transmisje live z eventów i konferencji
+- Zarządzanie social media (Facebook, Instagram, TikTok, YouTube)
+- Produkcja podcastów audio i wideo
+- Kampanie reklamowe Meta Ads i Google Ads
 
 ---
 
 ### Podcast Katowice
-**[podcastkatowice.pl](https://podcastkatowice.pl)**
+[podcastkatowice.pl](https://podcastkatowice.pl)
 
-Profesjonalne studio nagraniowe zlokalizowane w Katowicach, wyposażone w sprzęt klasy broadcast. Oferuje wynajem studia, kompleksową produkcję podcastów oraz nagrania wideo w kontrolowanych warunkach akustycznych.
+Profesjonalne studio nagraniowe w Katowicach, stworzone z myślą o twórcach, firmach i markach osobistych. Sprzęt klasy broadcast, kontrolowane warunki akustyczne i doświadczony zespół produkcyjny — wszystko po to, żeby Twój podcast lub nagranie wideo brzmiało i wyglądało profesjonalnie.
 
-| Usługa | Opis |
-|---|---|
-| Wynajem studia | Przestrzeń nagraniowa na godziny lub dni |
-| Produkcja podcastów | Nagranie, montaż, mastering audio |
-| Nagrania wideo | Sesje wideo w profesjonalnym oświetleniu |
-| Postprodukcja | Montaż, koloryzacja, sound design |
-| Dystrybucja | Publikacja na Spotify, Apple Podcasts i in. |
+**Co oferujemy:**
+- Wynajem studia nagraniowego na godziny i dni
+- Kompleksowa produkcja podcastów — nagranie, montaż, mastering
+- Nagrania wideo w profesjonalnym oświetleniu
+- Postprodukcja — montaż, koloryzacja, sound design
+- Dystrybucja na Spotify, Apple Podcasts i inne platformy
 
 ---
 
 ### WebDKW
-**[webdkw.net](https://webdkw.net)**
+[webdkw.net](https://webdkw.net)
 
-Agencja webowa tworząca strony i platformy internetowe w oparciu o dane i analitykę. Regularnie raportuje wyniki, dba o spokojną i relacyjną współpracę opartą na zaufaniu i przejrzystości działań.
+Tworzymy strony i platformy internetowe w oparciu o dane i analitykę. Nie zgadujemy — mierzymy, raportujemy i optymalizujemy. Regularnie informujemy o wynikach i dbamy o spokojną, relacyjną współpracę opartą na zaufaniu.
 
-| Usługa | Opis |
-|---|---|
-| Strony WWW | Projektowanie i wdrożenie stron firmowych |
-| E-commerce | Sklepy i platformy sprzedażowe |
-| Analityka GA4 | Konfiguracja Google Analytics 4 i GTM |
-| SEO | Audyty, optymalizacja i pozycjonowanie |
-| Raportowanie | Cykliczne raporty wyników i rekomendacje |
-
----
-
-## Stack technologiczny
-
-| Technologia | Wersja | Zastosowanie |
-|---|---|---|
-| [Next.js](https://nextjs.org) | 16 | Framework (App Router, Turbopack) |
-| [React](https://react.dev) | 19 | UI |
-| [TypeScript](https://typescriptlang.org) | 5.7 | Typowanie statyczne |
-| [Tailwind CSS](https://tailwindcss.com) | 4 | Stylowanie (design tokens) |
-| [Framer Motion](https://www.framer.com/motion/) | 12 | Animacje scroll i mount |
-| [Lucide React](https://lucide.dev) | latest | Ikony |
-| [Vercel Analytics](https://vercel.com/analytics) | 1.6 | Analityka ruchu |
-
----
-
-## Struktura projektu
-
-```
-.
-├── app/
-│   ├── globals.css          # Tokeny designu, paleta kolorów, typografia
-│   ├── layout.tsx           # Root layout, metadane SEO, fonty Google
-│   └── page.tsx             # Strona główna — kompozycja sekcji
-├── components/
-│   ├── hero.tsx             # Sekcja hero z tłem fotograficznym i statystykami
-│   ├── brands-section.tsx   # Dane marek i lista kart
-│   ├── brand-card.tsx       # Karta pojedynczej marki z logo i usługami
-│   └── footer.tsx           # Stopka z linkami i danymi kontaktowymi
-└── public/
-```
-
----
-
-## Uruchomienie lokalne
-
-```bash
-# Klonowanie repozytorium
-git clone https://github.com/webdkwseo/dkwgroup-brandings.git
-cd dkwgroup-brandings
-
-# Instalacja zależności
-npm install
-
-# Serwer deweloperski (Turbopack)
-npm run dev
-```
-
-Aplikacja dostępna pod adresem [http://localhost:3000](http://localhost:3000).
-
-```bash
-# Build produkcyjny
-npm run build
-
-# Uruchomienie produkcyjne
-npm start
-```
-
----
-
-## Design
-
-- **Paleta kolorów:** tlo `#171717`, tekst `#F7F7F7`, akcent `#F97316` (pomaranczowy)
-- **Typografia:** Inter (body) + Space Grotesk (headings) — Google Fonts
-- **Ksztalty:** zero border-radius — ostre, kwadratowe krawedzie w calym UI
-- **Tlo hero:** fotografia studia z nakladka `opacity: 85%`
-
----
-
-## Wdrozenie
-
-Projekt jest polaczony z Vercel. Kazdy push na branch `main` uruchamia automatyczny deployment produkcyjny.
-
-[Continue working on v0](https://v0.app/chat/projects/prj_IQhyVupgSbNBSOdsuLQIW5qvIIlb)
-
-<a href="https://v0.app/chat/api/kiro/clone/webdkwseo/dkwgroup-brandings" alt="Open in Kiro"><img src="https://pdgvvgmkdvyeydso.public.blob.vercel-storage.com/open%20in%20kiro.svg?sanitize=true" /></a>
+**Co robimy:**
+- Projektowanie i wdrożenie stron firmowych
+- Sklepy i platformy e-commerce
+- Wdrożenia i konfiguracja Google Analytics 4
+- Audyty SEO i pozycjonowanie
+- Cykliczne raporty wyników i rekomendacje
 
 ---
 
@@ -151,4 +61,4 @@ Projekt jest polaczony z Vercel. Kazdy push na branch `main` uruchamia automatyc
 
 ---
 
-&copy; 2025 DKW Group. Wszelkie prawa zastrzezone.
+&copy; 2025 DKW Group. Wszelkie prawa zastrzeżone.
