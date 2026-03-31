@@ -1,8 +1,7 @@
 "use client"
-
+// refreshed
 import { motion } from "framer-motion"
 import Link from "next/link"
-import Image from "next/image"
 import { ArrowRight } from "lucide-react"
 
 const stats = [
@@ -16,12 +15,10 @@ export function Hero() {
     <section className="min-h-screen flex flex-col justify-between px-6 md:px-12 lg:px-20 pt-16 pb-12 relative overflow-hidden">
       {/* Background image with dark overlay */}
       <div className="absolute inset-0 z-0">
-        <Image
+        <img
           src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/background-un81SvZ8R4QoZWHeV4hOsqxxrk8Qq7.avif"
           alt=""
-          fill
-          className="object-cover object-center"
-          priority
+          className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-background/85" />
         {/* Subtle orange tint top-right */}
@@ -35,11 +32,10 @@ export function Hero() {
         transition={{ duration: 0.5 }}
         className="relative z-10 flex items-center justify-between"
       >
-        <Image
+        <img
           src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/DKWinverted-CmPdP9yraPmc3vNh0nE0gMBj9xQvhf.webp"
           alt="DKW Group"
-          width={120}
-          height={40}
+          style={{ width: 120, height: 40 }}
           className="object-contain"
         />
         <Link

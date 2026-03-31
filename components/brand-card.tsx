@@ -3,7 +3,6 @@
 import { motion } from "framer-motion"
 import { ArrowUpRight } from "lucide-react"
 import Link from "next/link"
-import Image from "next/image"
 
 interface Service {
   label: string
@@ -76,11 +75,10 @@ export function BrandCard({
             <div>
               {logoSrc ? (
                 <div className="mb-4">
-                  <Image
+                  <img
                     src={logoSrc}
                     alt={logoAlt ?? name}
-                    width={logoWidth}
-                    height={logoHeight}
+                    style={{ width: logoWidth, height: logoHeight }}
                     className="object-contain object-left"
                   />
                 </div>
